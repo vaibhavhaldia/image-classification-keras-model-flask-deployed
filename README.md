@@ -55,6 +55,11 @@ It highlights the full pipeline:
 
       **python app.py** then go to **http://<192.168.ip.ip>:4100**
 
+4. This command **du -ah Img-Class-Env** lists the amount of space occupied by each file in the Img-Class-Env directory. 
+
+   The last line shows the memory consumed by the directory Img-Class-Env. We could observe that the environment folder occupies a lot of space on the disk.
+
+
 ---
 
 ## 🧠 Model Used
