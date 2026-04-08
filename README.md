@@ -25,11 +25,35 @@ It highlights the full pipeline:
 
 ## 🧰 Tech Stack
 
-* **Python**
-* **TensorFlow 2 / Keras**
-* **Flask**
-* **NumPy**
-* **Pillow (PIL)**
+1. Enable the env and install the packages
+
+      **python3 -m venv Img-Class-Env**
+      
+      **source Img-Class-Env/bin/activate**
+
+2. Update the pip package manager.
+
+      **pip install --upgrade pip**
+      Install the Flask package of version 1.1.2 as follows. Use the following command in the console.
+
+      **pip install Flask==1.1.2**
+      Install the tensorflow package of version 1.14.0 as follows.
+
+      **python -m pip install --upgrade setuptools**
+
+      **pip install protobuf==3.17.3**
+
+      **pip install --no-cache-dir  --force-reinstall -I grpcio==1.11.0**
+
+      **pip install tensorflow==1.14.0**
+
+      Install the pillow package of version 6.2.2 as follows, for working with images(like loading the images which we would see later).
+
+      **pip install pillow==6.2.2**
+
+3. go to the console, and execute the following command:
+
+      **python app.py** then go to **http://<192.168.ip.ip>:4100**
 
 ---
 
