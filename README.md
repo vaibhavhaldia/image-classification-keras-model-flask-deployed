@@ -205,8 +205,7 @@ http://127.0.0.1:5000/
 
 ## 🧠 Skills Gained
 
-* Deep Learning Model Usage (Transfer Learning)
-* TensorFlow/Keras API mastery
+* TensorFlow/Keras API model usage
 * Image preprocessing techniques
 * Flask backend development
 * Model deployment fundamentals
